@@ -4,6 +4,14 @@
 
 Help Pippin drive a train, grow flowers and build a rocket. Tidy Paws is an offline Android game with six 3D adventures, a dress-up closet and 20 Classic room puzzles.
 
+## Endless adventure
+
+Tap Pippin for a wave, then tap the level button. Each set of six levels visits every activity once. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save the next one. Free play lets you revisit a favorite game without losing your place.
+
+| Meet Pippin | Follow the trail | Bubble surprise |
+|:---:|:---:|:---:|
+| <img src="assets/home.png" width="230" alt="Pippin in the meadow"> | <img src="assets/trail.png" width="230" alt="The first train level"> | <img src="assets/bubbles.png" width="230" alt="Three star bubbles floating above a puzzle"> |
+
 ## Adventures
 
 | Toy train | Flower garden | Space rocket |
