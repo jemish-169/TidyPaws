@@ -2,11 +2,11 @@
 
 <img src="assets/icon.png" width="112" height="112" alt="Pippin the orange kitten in a conductor hat">
 
-Help Pippin drive a train, grow flowers and build a rocket. Tidy Paws is an offline Android game with eight 3D activities, a dress-up closet and 20 Classic room puzzles.
+Help Pippin drive a train, grow flowers and build a rocket. Tidy Paws is an offline Android game with 18 3D activities, a dress-up closet and 20 Classic room puzzles.
 
 ## Endless adventure
 
-Tap Pippin for a wave, then tap the level button. Each set of six levels visits every activity type once. Construction rounds cycle through the rocket, windmill and submarine. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save the next one. Free play lets you revisit a favorite game without losing your place.
+Tap Pippin for a wave, then tap the level button. Each set of six levels visits every activity type once. Construction rounds cycle through 13 builds, including the rocket, windmill and submarine. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save the next one. Free play lets you revisit a favorite game without losing your place.
 
 | Meet Pippin | Follow the trail | Bubble surprise |
 |:---:|:---:|:---:|
@@ -36,6 +36,14 @@ Each adventure unlocks an accessory. Try the chef hat in the rocket or wear head
 |:---:|:---:|
 | <img src="assets/windmill.png" width="230" alt="Completed windmill with pink sails"> | <img src="assets/submarine.png" width="230" alt="Completed yellow submarine cruising past coral"> |
 | Fit the tower, roof and sails, then catch the wind. | Add the hull, window and propeller, then take a dive. |
+
+## Visit Pippin’s house
+
+Tap to walk around, try the furniture, choose a rug and wall color, and take a companion to the meadow, cove or hill. Open Builds to make a marble run, a drawbridge, a lantern and more.
+
+| Pippin’s house | Marble Run | Starlight Hill |
+|:---:|:---:|:---:|
+| <img src="assets/house.png" width="230" alt="Pippin beside a sofa, lamp and drum"> | <img src="assets/marble-run.png" width="230" alt="The marble rolling toward a bell"> | <img src="assets/starlight-hill.png" width="230" alt="Pippin and Flit under the stars"> |
 
 ## For families
 
