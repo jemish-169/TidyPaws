@@ -6,7 +6,7 @@ Help Pippin drive a train, grow flowers and build a rocket. Tidy Paws is an offl
 
 ## Endless adventure
 
-Tap Pippin for a wave, then tap the level button. Each set of six levels visits every activity type once. Construction rounds cycle through 19 builds, including the rocket, windmill and submarine. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save the next one. Free play lets you revisit a favorite game without losing your place.
+Tap Pippin for a wave, then tap Level to discover all 27 activities. After the opening train ride, each set of five levels includes two builds, one music round and two classic games. Builds include the airplane, rocket and submarine. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save your place. Free Play lets you revisit a favorite game.
 
 | Meet Pippin | Follow the trail | Bubble surprise |
 |:---:|:---:|:---:|
