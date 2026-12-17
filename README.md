@@ -2,11 +2,11 @@
 
 <img src="assets/icon.png" width="112" height="112" alt="Pippin the orange kitten in a conductor hat">
 
-Help Pippin drive a train, grow flowers and build a rocket. Tidy Paws is an offline Android game with 21 3D activities, a dress-up closet and a walkable house.
+Help Pippin drive a train, grow flowers and build a rocket. Tidy Paws is an offline Android game with 27 3D activities, a dress-up closet and a walkable house.
 
 ## Endless adventure
 
-Tap Pippin for a wave, then tap the level button. Each set of six levels visits every activity type once. Construction rounds cycle through 14 builds, including the rocket, windmill and submarine. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save the next one. Free play lets you revisit a favorite game without losing your place.
+Tap Pippin for a wave, then tap the level button. Each set of six levels visits every activity type once. Construction rounds cycle through 19 builds, including the rocket, windmill and submarine. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save the next one. Free play lets you revisit a favorite game without losing your place.
 
 | Meet Pippin | Follow the trail | Bubble surprise |
 |:---:|:---:|:---:|
@@ -39,11 +39,11 @@ Each adventure unlocks an accessory. Try the chef hat in the rocket or wear head
 
 ## Vehicles and music
 
-Choose Vehicles or Music in Free Play to find a favorite. Build an airplane and watch it take off, fit a sailboat together, or play piano, xylophone and drums.
+All Games includes every build. Browse Builds, Vehicles, Music, Nature, Space or Party in Free Play. Fly a helicopter, drive a moon rover, float a balloon, open a treehouse, spin a waterwheel, or play chimes.
 
-| Airplane | Xylophone |
-|:---:|:---:|
-| <img src="assets/airplane.png" width="230" alt="A blue toy airplane with yellow wings assembled on its launch pad"> | <img src="assets/xylophone.png" width="230" alt="Colorful xylophone bars with a guiding star"> |
+| Airplane | Xylophone | Helicopter |
+|:---:|:---:|:---:|
+| <img src="assets/airplane.png" width="230" alt="A blue toy airplane with yellow wings assembled on its launch pad"> | <img src="assets/xylophone.png" width="230" alt="Colorful xylophone bars with a guiding star"> | <img src="assets/helicopter.png" width="230" alt="A toy helicopter assembled in the meadow"> |
 
 ## Visit Pippin’s house
 
@@ -52,6 +52,14 @@ Tap to walk around, try the furniture, choose a rug and wall color, and take a c
 | Pippin’s house | Marble Run | Starlight Hill |
 |:---:|:---:|:---:|
 | <img src="assets/house.png" width="230" alt="Pippin beside a sofa, lamp and drum"> | <img src="assets/marble-run.png" width="230" alt="The marble rolling toward a bell"> | <img src="assets/starlight-hill.png" width="230" alt="Pippin and Flit under the stars"> |
+
+## Outfits and badges
+
+Dress Pippin in a raincoat or rainbow cape, then earn four more outfits by playing. Tap Badges on Home to see the seven milestones and your progress.
+
+| Full outfits | My badges |
+|:---:|:---:|
+| <img src="assets/full-outfits.png" width="230" alt="Six colorful full outfits in Pippin’s closet"> | <img src="assets/badges.png" width="230" alt="Large badge cards showing earned medals and progress"> |
 
 ## For families
 
