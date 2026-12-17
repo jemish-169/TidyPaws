@@ -49,6 +49,7 @@ Tap to walk around, try the furniture, choose a rug and wall color, and take a c
 
 - No ads, purchases or sign-in.
 - Progress and outfit choices stay on the device.
+- Read the [Tidy Paws privacy policy](https://sites.google.com/view/tidy-paw-privacy-policy/home).
 - Grown-ups can set optional breaks after 10, 20 or 30 minutes.
 - The 3D scenes need WebGL and a current Android System WebView.
 
