@@ -2,11 +2,11 @@
 
 <img src="assets/icon.png" width="112" height="112" alt="Pippin the orange kitten in a conductor hat">
 
-Help Pippin drive a train, grow flowers and build a rocket. Tidy Paws is an offline Android game with 18 3D activities, a dress-up closet and 20 Classic room puzzles.
+Help Pippin drive a train, grow flowers and build a rocket. Tidy Paws is an offline Android game with 21 3D activities, a dress-up closet and a walkable house.
 
 ## Endless adventure
 
-Tap Pippin for a wave, then tap the level button. Each set of six levels visits every activity type once. Construction rounds cycle through 13 builds, including the rocket, windmill and submarine. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save the next one. Free play lets you revisit a favorite game without losing your place.
+Tap Pippin for a wave, then tap the level button. Each set of six levels visits every activity type once. Construction rounds cycle through 14 builds, including the rocket, windmill and submarine. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save the next one. Free play lets you revisit a favorite game without losing your place.
 
 | Meet Pippin | Follow the trail | Bubble surprise |
 |:---:|:---:|:---:|
@@ -28,7 +28,7 @@ Tap Pippin for a wave, then tap the level button. Each set of six levels visits 
 
 <img src="assets/games.png" width="240" alt="Six illustrated game cards"> <img src="assets/closet.png" width="240" alt="Pippin wearing six different accessories">
 
-Each adventure unlocks an accessory. Try the chef hat in the rocket or wear headphones in the garden. For a quieter activity, open Classic mode to find toys, wipe paw prints and tidy rooms.
+Each adventure unlocks an accessory. Try the chef hat in the rocket or wear headphones in the garden.
 
 ## Construction puzzles
 
@@ -36,6 +36,14 @@ Each adventure unlocks an accessory. Try the chef hat in the rocket or wear head
 |:---:|:---:|
 | <img src="assets/windmill.png" width="230" alt="Completed windmill with pink sails"> | <img src="assets/submarine.png" width="230" alt="Completed yellow submarine cruising past coral"> |
 | Fit the tower, roof and sails, then catch the wind. | Add the hull, window and propeller, then take a dive. |
+
+## Vehicles and music
+
+Choose Vehicles or Music in Free Play to find a favorite. Build an airplane and watch it take off, fit a sailboat together, or play piano, xylophone and drums.
+
+| Airplane | Xylophone |
+|:---:|:---:|
+| <img src="assets/airplane.png" width="230" alt="A blue toy airplane with yellow wings assembled on its launch pad"> | <img src="assets/xylophone.png" width="230" alt="Colorful xylophone bars with a guiding star"> |
 
 ## Visit Pippin’s house
 
@@ -50,7 +58,6 @@ Tap to walk around, try the furniture, choose a rug and wall color, and take a c
 - No ads, purchases or sign-in.
 - Progress and outfit choices stay on the device.
 - Read the [Tidy Paws privacy policy](https://sites.google.com/view/tidy-paw-privacy-policy/home).
-- Grown-ups can set optional breaks after 10, 20 or 30 minutes.
 - The 3D scenes need WebGL and a current Android System WebView.
 
 Screenshots show the game running in a browser at phone dimensions.
