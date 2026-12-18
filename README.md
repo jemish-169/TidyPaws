@@ -1,6 +1,6 @@
 # Tidy Paws: 3D Kitten Games
 
-<img src="assets/play-store/feature.webp" width="800" alt="Tidy Paws logo alongside Pippin and a colorful toy train">
+<img src="assets/play-store/feature.webp" width="800" alt="Tidy Paws logo beside Pippin driving a wooden toy train through a sunny meadow">
 
 Tidy Paws is an Android game for children ages 3–10. Meet Pippin, a playful kitten who loves toy trains, silly hats and exploring colorful 3D places.
 
@@ -26,6 +26,8 @@ Version 1.0.0 is in preparation for release.
 - **Release services** with Google AdMob and Firebase Remote Config, Crashlytics and Analytics.
 
 ## Screenshots
+
+Illustrated store previews with gameplay from version 1.0.0.
 
 <table>
   <tr>
