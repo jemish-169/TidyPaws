@@ -25,21 +25,13 @@ Version 1.0.0 is in preparation for release.
 - **3D scenes and controls** with Three.js, JavaScript and WebGL.
 - **Release services** with Google AdMob and Firebase Remote Config, Crashlytics and Analytics.
 
-## Screenshots
-
-Illustrated store previews with gameplay from version 1.0.0.
+## Artwork
 
 <table>
   <tr>
-    <td align="center"><img src="assets/play-store/01-train.webp" width="250" alt="Toy train with three wagons and their passengers"></td>
-    <td align="center"><img src="assets/play-store/02-rocket.webp" width="250" alt="Pippin and three rocket pieces beside the launch pad"></td>
-    <td align="center"><img src="assets/play-store/03-places.webp" width="250" alt="Pippin walks on Shell Beach above the swipeable Places row"></td>
-    <td align="center"><img src="assets/play-store/04-home.webp" width="250" alt="Pippin in the meadow on the home screen"></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/play-store/05-pets.webp" width="250" alt="Illustrated companion gallery with four pets"></td>
-    <td align="center"><img src="assets/play-store/06-closet.webp" width="250" alt="Six colorful outfits in Pippin’s closet"></td>
-    <td align="center"><img src="assets/play-store/07-music.webp" width="250" alt="Four bright piano keys and a guiding star"></td>
-    <td align="center"><img src="assets/play-store/08-badges.webp" width="250" alt="Earned medals and progress in the badge collection"></td>
+    <td align="center"><img src="assets/posters/01-train-poster.webp" width="240" alt="Pippin drives a blue and yellow wooden toy train"></td>
+    <td align="center"><img src="assets/posters/02-rocket-poster.webp" width="240" alt="Pippin fits the three pieces of a toy rocket together"></td>
+    <td align="center"><img src="assets/posters/03-beach-poster.webp" width="240" alt="Pippin and Bubbles watch a toy sailboat at Shell Beach"></td>
+    <td align="center"><img src="assets/posters/04-music-poster.webp" width="240" alt="Pippin wears headphones and plays a colorful four-key piano"></td>
   </tr>
 </table>
