@@ -1,71 +1,43 @@
 # Tidy Paws: 3D Kitten Games
 
-<img src="assets/icon.png" width="112" height="112" alt="Pippin the orange kitten in a conductor hat">
+<img src="assets/play-store/feature.webp" width="800" alt="Tidy Paws logo alongside Pippin and a colorful toy train">
 
-Help Pippin drive a train, grow flowers and build a rocket. Tidy Paws is an offline Android game with 27 3D activities, a dress-up closet and a walkable house.
+Tidy Paws is an Android game for children ages 3–10. Meet Pippin, a playful kitten who loves toy trains, silly hats and exploring colorful 3D places.
 
-## Endless adventure
+## Features
 
-Tap Pippin for a wave, then tap Level to discover all 27 activities. After the opening train ride, each set of five levels includes two builds, one music round and two classic games. Builds include the airplane, rocket and submarine. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save your place. Tap Play to revisit a favorite game.
+- **Play and build**. Load the toy train, build rockets and submarines, grow flowers, stack ice cream and play musical instruments.
+- **Explore with Pippin**. Drag to move, swipe through the Places row to travel, and discover completed builds on display.
+- **Find companions**. Visit new Places to unlock pets, then pick a companion from the illustrated gallery.
+- **Dress up and collect**. Earn badges, unlock outfits and find treasures as you play.
+- **Play offline**. Core gameplay works offline. The Play Store release shows ads when online. It offers no accounts, chat or in-app purchases.
 
-| Meet Pippin | Follow the trail | Bubble surprise |
-|:---:|:---:|:---:|
-| <img src="assets/home.png" width="230" alt="Pippin in the meadow"> | <img src="assets/trail.png" width="230" alt="The first train level"> | <img src="assets/bubbles.png" width="230" alt="Three star bubbles floating above a puzzle"> |
+## Google Play
 
-## Adventures
+Version 1.0.0 is in preparation for release.
 
-| Toy train | Flower garden | Space rocket |
-|:---:|:---:|:---:|
-| <img src="assets/train.png" width="230" alt="Toys waiting to board the train"> | <img src="assets/garden.png" width="230" alt="Three buds and their matching pots"> | <img src="assets/rocket.png" width="230" alt="Rocket pieces beside the launch pad"> |
-| Load the wagons and blow the whistle. | Match the buds and make it rain. | Stack the pieces and count down to liftoff. |
+- [Privacy policy](https://sites.google.com/view/tidy-paw-privacy-policy/home)
+- [Support](mailto:elite.apps169@gmail.com)
 
-| Bowling | Piano | Ice cream |
-|:---:|:---:|:---:|
-| <img src="assets/bowling.png" width="230" alt="Pippin beside the bowling lane"> | <img src="assets/piano.png" width="230" alt="A star showing which piano key to play"> | <img src="assets/ice-cream.png" width="230" alt="Three flavors and a picture order"> |
-| Tap or swipe to roll. | Copy a tune or make up your own. | Follow the shapes and stack the scoops. |
+## Technology Stack
 
-## Choose a game and dress up Pippin
+- **Android** with Java and Android System WebView.
+- **3D scenes and controls** with Three.js, JavaScript and WebGL.
+- **Release services** with Google AdMob and Firebase Remote Config, Crashlytics and Analytics.
 
-<img src="assets/games.png" width="240" alt="Six illustrated game cards"> <img src="assets/closet.png" width="240" alt="Pippin wearing six different accessories">
+## Screenshots
 
-Each adventure unlocks an accessory. Try the chef hat in the rocket or wear headphones in the garden.
-
-## Construction puzzles
-
-| Windmill | Submarine |
-|:---:|:---:|
-| <img src="assets/windmill.png" width="230" alt="Completed windmill with pink sails"> | <img src="assets/submarine.png" width="230" alt="Completed yellow submarine cruising past coral"> |
-| Fit the tower, roof and sails, then catch the wind. | Add the hull, window and propeller, then take a dive. |
-
-## Vehicles and music
-
-Open Play to browse Builds, Vehicles, Music, Nature, Space or Party. All Games includes every build. Fly a helicopter, drive a moon rover, float a balloon, open a treehouse, spin a waterwheel, or play chimes.
-
-| Airplane | Xylophone | Helicopter |
-|:---:|:---:|:---:|
-| <img src="assets/airplane.png" width="230" alt="A blue toy airplane with yellow wings assembled on its launch pad"> | <img src="assets/xylophone.png" width="230" alt="Colorful xylophone bars with a guiding star"> | <img src="assets/helicopter.png" width="230" alt="A toy helicopter assembled in the meadow"> |
-
-## Explore Places
-
-Drag anywhere in the scene to walk and tap furniture to interact. Swipe the Places row above Home, Pets, and Builds to travel. Build a toy or finish an activity to open the garden, beach, Starlight Hill, space station and underwater world. Pick a companion from the picture cards in Pets. Pippin returns to the last Place you visited.
-
-| Pippin’s house | Companions | Shell Beach |
-|:---:|:---:|:---:|
-| <img src="assets/house-exploration.png" width="230" alt="Pippin in the house above the swipeable Places row"> | <img src="assets/companions.png" width="230" alt="Four illustrated companion cards with names and unlock hints"> | <img src="assets/shell-beach.png" width="230" alt="A sailboat built in the game on display at Shell Beach"> |
-
-## Outfits and badges
-
-Dress Pippin in a raincoat or rainbow cape, then earn four more outfits by playing. Tap Badges on Home to see the seven milestones and your progress.
-
-| Full outfits | My badges |
-|:---:|:---:|
-| <img src="assets/full-outfits.png" width="230" alt="Six colorful full outfits in Pippin’s closet"> | <img src="assets/badges.png" width="230" alt="Large badge cards showing earned medals and progress"> |
-
-## For families
-
-- The game works offline and shows ads when online. It offers no in-app purchases or sign-in.
-- Progress and outfit choices stay on the device.
-- Read the [Tidy Paws privacy policy](https://sites.google.com/view/tidy-paw-privacy-policy/home).
-- The 3D scenes need WebGL and a current Android System WebView.
-
-Screenshots show the game running in a browser at phone dimensions.
+<table>
+  <tr>
+    <td align="center"><img src="assets/play-store/01-train.webp" width="250" alt="Toy train with three wagons and their passengers"></td>
+    <td align="center"><img src="assets/play-store/02-rocket.webp" width="250" alt="Pippin and three rocket pieces beside the launch pad"></td>
+    <td align="center"><img src="assets/play-store/03-places.webp" width="250" alt="Pippin walks on Shell Beach above the swipeable Places row"></td>
+    <td align="center"><img src="assets/play-store/04-home.webp" width="250" alt="Pippin in the meadow on the home screen"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/play-store/05-pets.webp" width="250" alt="Illustrated companion gallery with four pets"></td>
+    <td align="center"><img src="assets/play-store/06-closet.webp" width="250" alt="Six colorful outfits in Pippin’s closet"></td>
+    <td align="center"><img src="assets/play-store/07-music.webp" width="250" alt="Four bright piano keys and a guiding star"></td>
+    <td align="center"><img src="assets/play-store/08-badges.webp" width="250" alt="Earned medals and progress in the badge collection"></td>
+  </tr>
+</table>
