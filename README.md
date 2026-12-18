@@ -6,7 +6,7 @@ Help Pippin drive a train, grow flowers and build a rocket. Tidy Paws is an offl
 
 ## Endless adventure
 
-Tap Pippin for a wave, then tap Level to discover all 27 activities. After the opening train ride, each set of five levels includes two builds, one music round and two classic games. Builds include the airplane, rocket and submarine. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save your place. Free Play lets you revisit a favorite game.
+Tap Pippin for a wave, then tap Level to discover all 27 activities. After the opening train ride, each set of five levels includes two builds, one music round and two classic games. Builds include the airplane, rocket and submarine. Toys change places, recipes and tunes change, and bubbles occasionally appear to pop. Finish a level to save your place. Tap Play to revisit a favorite game.
 
 | Meet Pippin | Follow the trail | Bubble surprise |
 |:---:|:---:|:---:|
@@ -39,19 +39,19 @@ Each adventure unlocks an accessory. Try the chef hat in the rocket or wear head
 
 ## Vehicles and music
 
-All Games includes every build. Browse Builds, Vehicles, Music, Nature, Space or Party in Free Play. Fly a helicopter, drive a moon rover, float a balloon, open a treehouse, spin a waterwheel, or play chimes.
+Open Play to browse Builds, Vehicles, Music, Nature, Space or Party. All Games includes every build. Fly a helicopter, drive a moon rover, float a balloon, open a treehouse, spin a waterwheel, or play chimes.
 
 | Airplane | Xylophone | Helicopter |
 |:---:|:---:|:---:|
 | <img src="assets/airplane.png" width="230" alt="A blue toy airplane with yellow wings assembled on its launch pad"> | <img src="assets/xylophone.png" width="230" alt="Colorful xylophone bars with a guiding star"> | <img src="assets/helicopter.png" width="230" alt="A toy helicopter assembled in the meadow"> |
 
-## Visit Pippin’s house
+## Explore Places
 
-Tap to walk around, try the furniture, choose a rug and wall color, and take a companion to the meadow, cove or hill. Open Builds to make a marble run, a drawbridge, a lantern and more.
+Drag anywhere in the scene to walk and tap furniture to interact. Preview each Place, then build a toy or finish an activity to open the garden, beach, Starlight Hill, space station and underwater world. Bring a companion and see your completed builds in those places.
 
-| Pippin’s house | Marble Run | Starlight Hill |
+| Pippin’s house | Places | Shell Beach |
 |:---:|:---:|:---:|
-| <img src="assets/house.png" width="230" alt="Pippin beside a sofa, lamp and drum"> | <img src="assets/marble-run.png" width="230" alt="The marble rolling toward a bell"> | <img src="assets/starlight-hill.png" width="230" alt="Pippin and Flit under the stars"> |
+| <img src="assets/house-exploration.png" width="230" alt="Pippin in the house with the floating drag control"> | <img src="assets/places.png" width="230" alt="Six illustrated Place cards with activities that unlock them"> | <img src="assets/shell-beach.png" width="230" alt="A sailboat built in the game on display at Shell Beach"> |
 
 ## Outfits and badges
 
@@ -63,7 +63,7 @@ Dress Pippin in a raincoat or rainbow cape, then earn four more outfits by playi
 
 ## For families
 
-- No ads, purchases or sign-in.
+- The game works offline and shows ads when online. It offers no in-app purchases or sign-in.
 - Progress and outfit choices stay on the device.
 - Read the [Tidy Paws privacy policy](https://sites.google.com/view/tidy-paw-privacy-policy/home).
 - The 3D scenes need WebGL and a current Android System WebView.
