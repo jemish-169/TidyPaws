@@ -47,11 +47,11 @@ Open Play to browse Builds, Vehicles, Music, Nature, Space or Party. All Games i
 
 ## Explore Places
 
-Drag anywhere in the scene to walk and tap furniture to interact. Preview each Place, then build a toy or finish an activity to open the garden, beach, Starlight Hill, space station and underwater world. Bring a companion and see your completed builds in those places.
+Drag anywhere in the scene to walk and tap furniture to interact. Swipe the Places row above Home, Pets, and Builds to travel. Build a toy or finish an activity to open the garden, beach, Starlight Hill, space station and underwater world. Pick a companion from the picture cards in Pets. Pippin returns to the last Place you visited.
 
-| Pippin’s house | Places | Shell Beach |
+| Pippin’s house | Companions | Shell Beach |
 |:---:|:---:|:---:|
-| <img src="assets/house-exploration.png" width="230" alt="Pippin in the house with the floating drag control"> | <img src="assets/places.png" width="230" alt="Six illustrated Place cards with activities that unlock them"> | <img src="assets/shell-beach.png" width="230" alt="A sailboat built in the game on display at Shell Beach"> |
+| <img src="assets/house-exploration.png" width="230" alt="Pippin in the house above the swipeable Places row"> | <img src="assets/companions.png" width="230" alt="Four illustrated companion cards with names and unlock hints"> | <img src="assets/shell-beach.png" width="230" alt="A sailboat built in the game on display at Shell Beach"> |
 
 ## Outfits and badges
 
