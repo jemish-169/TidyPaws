@@ -10,11 +10,12 @@ Tidy Paws is an Android game for children ages 3–10. Meet Pippin, a playful ki
 - **Explore with Pippin**. Drag to move, swipe through the Places row to travel, and discover completed builds on display.
 - **Find companions**. Visit new Places to unlock pets, then pick a companion from the illustrated gallery.
 - **Dress up and collect**. Earn badges, unlock outfits and find treasures as you play.
+- **Feel it**. Gentle vibrations follow taps, builds and finished levels. They can be turned off in the pause menu.
 - **Play offline**. Core gameplay works offline. The Play Store release shows ads when online. It offers no accounts, chat or in-app purchases.
 
 ## Google Play
 
-Version 1.0.0 is in preparation for release.
+Version 1.0.1 is in preparation for release. It fixes a crash that stopped the game from opening on some phones and brings Pippin back to the same place if the phone closes the game.
 
 - [Privacy policy](https://sites.google.com/view/tidy-paw-privacy-policy/home)
 - [Support](mailto:elite.apps169@gmail.com)
